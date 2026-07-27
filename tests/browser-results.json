@@ -1,0 +1,23 @@
+{
+  "desktop": {
+    "transform_changed": true,
+    "transform_1": "matrix3d(0.995031, 0, -0.0995669, 0, 0, 1, 0, 0, 0.0995669, 0, 0.995031, 0, 0, 0, 0, 1)",
+    "transform_2": "matrix3d(-0.542462, 0, -0.840081, 0, 0, 1, 0, 0, 0.840081, 0, -0.542462, 0, 0, 0, 0, 1)",
+    "empty_catalog": true,
+    "errors": []
+  },
+  "mobile": {
+    "transform_changed": true,
+    "bottom_nav_display": "grid",
+    "errors": []
+  },
+  "reduced_motion": {
+    "animation_name": "none",
+    "transform": "none"
+  },
+  "admin": {
+    "activation_form": true,
+    "stuck_loading": false,
+    "errors": []
+  }
+}
